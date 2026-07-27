@@ -2,25 +2,25 @@ import StatCard from "./StatCard";
 
 type Stat = {
     value: string;
-    label: string;
+    description: string;
 };
 
 const stats: Stat[] = [ 
     {
         value: "+8",
-        label: "Anos de estudo",
+        description: "Anos de estudo",
     },
     {
         value: "+15",
-        label: "Projetos concluídos",
+        description: "Projetos concluídos",
     },
     {
         value: "3",
-        label: "Áreas de especialização",
+        description: "Áreas de especialização",
     },
     {
         value: "∞",
-        label: "Vontade de aprender",
+        description: "Vontade de aprender",
     },
 ];
 
@@ -32,7 +32,7 @@ function HeroStats() {
 
                 <StatCard
                     value={stat.value}
-                    label={stat.label}
+                    description={stat.description}
                 />
 
             ))}

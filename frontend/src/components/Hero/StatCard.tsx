@@ -1,7 +1,6 @@
 type StatCardProps = {
-  container: string;
   value: string;
-  label: string;
+  description: string;
 };
 
 const StatCardStyles = {
@@ -10,12 +9,11 @@ const StatCardStyles = {
   subtitle: "mt-6 max-w-2xl text-lg text-zinc-400 text-purple-900",
 };
 
-function StatCard({container, value, label}: StatCardProps) {
+function StatCard({value, description}: StatCardProps) {
   return (
     <div className={StatCardStyles.container}>
       <h2 className={StatCardStyles.title}>{value}</h2>
-
-      <p className={StatCardStyles.subtitle}>{label}</p>
+      <p className={StatCardStyles.subtitle}>{description}</p>
     </div>
   );
 }
